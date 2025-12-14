@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #bfbccf;
+      color: #e71ca3;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(120deg, #4e54c8, #8f94fb);
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      margin-bottom: 15px;
+    }
+    nav {
+      background: #222;
+      padding: 10px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover { color: #8f94fb; }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #4e54c8;
+    }
+    .about p { text-align: center; max-width: 700px; margin: auto; }
+
+    .skills .skill {
+      margin: 10px 0;
+    }
+    .skill-name { font-weight: bold; }
+    .progress {
+      background: #ddd;
+      border-radius: 20px;
+      overflow: hidden;
+      margin-top: 5px;
+    }
+    .progress-bar {
+      height: 20px;
+      background: #4e54c8;
+      width: 0;
+      transition: width 1.5s;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .card:hover { transform: translateY(-5px); }
+
+    .contact form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .contact input, .contact textarea {
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    .contact button {
+      padding: 10px;
+      border: none;
+      background: #4e54c8;
+      color: #fff;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .contact button:hover { background: #3b40a4; }
+
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+    .resume-btn {
+      display: inline-block;
+      padding: 12px 28px;
+      background: #fff;
+      color: #4e54c8;
+      border-radius: 30px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 0 0 rgba(255,255,255,0.7);
+      animation: pulse 2s infinite;
+    }
+    .resume-btn:hover {
+      background: #4e54c8;
+      color: #fff;
+      animation: none;
+    }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(255,255,255,0.7); }
+      70% { box-shadow: 0 0 0 20px rgba(255,255,255,0); }
+      100% { box-shadow: 0 0 0 0 rgba(255,255,255,0); }
+    }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="images/image.jpeg" alt="Profile Photo">
+  <h1>DEVISRI PANDIYAN </h1>
+  <p>Master of Science Student</p>
+  <br>
+  <a href="Resume.pdf" download class="resume-btn">Download Resume</a>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="about">
+  <h2>About Me</h2>
+  <p>
+    I am a student passionate about web development and software projects.
+    I enjoy building responsive websites using HTML, CSS, JavaScript, and PHP.
+  </p>
+</section>
+
+<section id="skills" class="skills">
+  <h2>Skills</h2>
+  <div class="skill">
+    <div class="skill-name">HTML</div>
+    <div class="progress"><div class="progress-bar" data-width="90%"></div></div>
+  </div>
+  <div class="skill">
+    <div class="skill-name">CSS</div>
+    <div class="progress"><div class="progress-bar" data-width="85%"></div></div>
+  </div>
+  <div class="skill">
+    <div class="skill-name">JavaScript</div>
+    <div class="progress"><div class="progress-bar" data-width="75%"></div></div>
+  </div>
+  <div class="skill">
+    <div class="skill-name">PHP / MySQL</div>
+    <div class="progress"><div class="progress-bar" data-width="70%"></div></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="card">
+      <h3>QR Code Attendance System</h3>
+      <p>Automation of attendance using QR codes with Admin, Staff, and Student modules.</p>
+    </div>
+    <div class="card">
+      <h3>Travel Bucket</h3>
+      <p>Web-based system to a travel bucket list is a personal, aspirational list of destinations, experiences, or adventures someone dreams of having in their lifetime</p>
+    </div>
+    <div class="card">
+      <h3>Super Hero</h3>
+      <p>A strong desire to help others and fight for justice, often stemming from personal loss profile using HTML, CSS, and JavaScript.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+  <form onsubmit="sendMessage(event)">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2025 Devisri Pandiyan | Student Portfolio</p>
+</footer>
+
+<script>
+  // Animate skill bars
+  window.addEventListener('load', () => {
+    document.querySelectorAll('.progress-bar').forEach(bar => {
+      bar.style.width = bar.dataset.width;
+    });
+  });
+
+  function sendMessage(e) {
+    e.preventDefault();
+    alert('Thank you! Your message has been sent.');
+    e.target.reset();
+  }
+</script>
+
+</body>
+</html>
